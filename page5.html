@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ресурсы и связь — WildCats</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo-link" href="index.html">
+        <img src="images/logo.png" alt="Логотип команды WildCats" width="56" height="56">
+        <span class="logo-text">WildCats</span>
+    </a>
+    <nav>
+        <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="page1.html">Команда</a></li>
+                <li><a href="page2.html">Проект</a></li>
+                <li><a href="page3.html">Робот</a></li>
+                <li><a href="page4.html">Дневник</a></li>
+                <li><a href="page5.html" class="active">Ресурсы</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Ресурсы и связь</h1>
+    <p>Команде нужны наставники, спонсоры и друзья из других команд. Мы тоже хотим делиться тем, что узнали. Когда команды обмениваются знаниями, у всех появляются новые ресурсы.</p>
+
+    <h2 id="library">Открытая библиотека для других команд</h2>
+
+    <h3>Советы по программированию</h3>
+    <ul>
+        <li>Давай блокам понятные имена.</li>
+        <li>Проверяй программу на одной миссии, а потом на всех вместе.</li>
+        <li>Сохраняй каждую версию программы, чтобы можно было вернуться назад.</li>
+    </ul>
+
+    <h3>Как мы тестируем робота</h3>
+    <ol>
+        <li>Ставим робота на стартовую точку поля.</li>
+        <li>Запускаем программу и смотрим, что делает робот.</li>
+        <li>Записываем результат в дневник.</li>
+        <li>Решаем, что нужно изменить, и собираем новую версию.</li>
+    </ol>
+
+    <h3>Шаблон записи для дневника</h3>
+    <table>
+        <tr>
+            <th>Дата</th>
+            <th>Тег</th>
+            <th>Что произошло</th>
+            <th>Что решили дальше</th>
+        </tr>
+        <tr>
+            <td>__.__.2026</td>
+            <td>робот / проект / команда</td>
+            <td>коротко опиши событие</td>
+            <td>напиши следующий шаг</td>
+        </tr>
+    </table>
+    <p>Посмотреть, как мы ведём свой дневник, можно на странице <a href="page4.html">«Дневник»</a>.</p>
+
+    <h2>Как можно нам помочь</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Наставникам</h3>
+            <p>Расскажите, как вы решали похожие задачи, или проверьте нашу идею.</p>
+        </div>
+        <div class="card">
+            <h3>Спонсорам</h3>
+            <p>Помогите нам с деталями, поездкой на соревнование или печатью материалов.</p>
+        </div>
+        <div class="card">
+            <h3>Другим командам</h3>
+            <p>Давайте обмениваться советами и вместе тренироваться.</p>
+        </div>
+    </div>
+
+    <h2>Написать нам</h2>
+    <form action="#" method="get">
+        <label for="name">Ваше имя</label>
+        <input type="text" id="name" name="name" placeholder="Например, Алия">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com">
+
+        <label for="who">Кто вы</label>
+        <select id="who" name="who">
+            <option>Наставник</option>
+            <option>Спонсор</option>
+            <option>Другая команда</option>
+        </select>
+
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button class="button" type="submit">Отправить</button>
+    </form>
+    <p class="note">Форма пока только показывает, как будет выглядеть страница. Письма она не отправляет.</p>
+
+    <h2>Соревнование</h2>
+    <p>Мы участвуем в FIRST LEGO League Challenge. Подробнее о программе можно прочитать на сайте <a href="https://education.lego.com/en-us/first-lego-league/" target="_blank">LEGO Education</a>.</p>
+
+    <h2 id="sources">Источники и авторские права</h2>
+    <ul>
+        <li>Рисунки на сайте (логотип, команда, робот, схема, заглушка для фото) сделаны с помощью ИИ-помощника Claude (Anthropic) специально для этого сайта. Позже мы заменим их настоящими фото команды и робота.</li>
+        <li>Информация о теме сезона BIOGLOW 2026–27 и о ценностях FIRST взята с сайта LEGO Education: education.lego.com/first-lego-league.</li>
+        <li>Шрифт: Arial (стандартный шрифт компьютера).</li>
+        <li>Код страниц и стили написаны для школьного проекта по предмету ICT.</li>
+    </ul>
+</main>
+
+<footer>
+    <p><a href="index.html">На главную</a></p>
+    <p>WildCats · команда FIRST LEGO League Challenge · NIS IB · сезон BIOGLOW 2026–27</p>
+    <p>Рисунки на сайте сделаны с помощью ИИ Claude (Anthropic). <a href="page5.html#sources">Источники и авторские права</a></p>
+</footer>
+
+</body>
+</html>
