@@ -118,6 +118,15 @@ img {
     margin: 16px 0;
 }
 
+.robot-photo {
+    display: block;
+    max-height: 520px;
+    width: auto;
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 16px auto;
+}
+
 /* кнопки */
 .buttons {
     margin: 20px 0;
